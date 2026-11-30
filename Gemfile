@@ -62,6 +62,6 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "inertia_rails", "~> 3.23"
+gem "inertia_rails", "~> 3.24"
 
 gem "rails_vite", "~> 0.2"
